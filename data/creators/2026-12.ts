@@ -3,55 +3,73 @@ export const pickups202612 = {
     creators: [
         {
             id: 'rec_nov_01',
-            name: 'name',
-            romanName: 'ROMANNAME',
-            feature: 'テスト',
-            reason: 'テスト2',
-            image: '/tsc-official/202612pickupxxx.webp',
-            themeColor: '#ff88b9',
+            name: 'あいてち',
+            romanName: 'i_techi',
+            feature: '寝落ちから晩酌まで癒やしのまったり空間を届ける紅いきつね',
+            reason: '年齢・性別不詳の野良で活動中！ゲーム実況の配信や動画投稿をしている「紅いきつねのあいてち（i_techi）」です！ぜひ「てちさん」「てっちゃん」「てちてち」など気軽に呼んでください。雑談を交えながらのまったり配信がメインなので、作業のお供や晩酌、睡眠導入にもぴったり！日によっては寝かしつけ配信もしているので、いつでもふらっと寝落ちしに来てください。Apex、DbD、LoL、モンハンなど幅広く遊んでいますが、ホラー耐性だけはマイナスに振り切っているため全力で避けて通っています！2026年2月に本格始動したばかりですが、今後はトーク力を磨きつつTRPGやマダミスにも挑戦予定！支えてくださる皆様に癒やしと楽しい時間をお返しできるよう、マイペースにがんばっていきます！',
+            image: '/tsc-official/202612pickupi_techi.webp',
+            themeColor: '#cc0000',
             // 🌟 ここを追加！キャラクター個別の微調整ダイヤル
-            adjustX: "15%",     // マイナスで左、プラスで右に移動（例: "-5%"）
+            adjustX: "8%",     // マイナスで左、プラスで右に移動（例: "-5%"）
+            adjustScale: 0.9,  // バストアップが大きい場合は小さく調整
+            adjustY: "-1.5%",    // 位置の微調整（マイナスで上、プラスで下に移動）
             // 🌟 SNS・プラットフォームリンクを追加
             links: {
-                x: 'https://x.com/xxx',
-                twitch: 'https://www.twitch.tv/xxx',
-                youtube: 'https://www.youtube.com/xxx', // 無い場合は省略または null
+                x: 'https://x.com/i_techi_channel',
+                twitch: 'https://www.twitch.tv/i_techi',
+                youtube: 'https://www.youtube.com/@i_techi', // 無い場合は省略または null
             },
         },
         {
             id: 'rec_nov_02',
-            name: 'name',
-            romanName: 'ROMANNAME',
-            feature: 'テスト',
-            reason: 'テスト2',
-            image: '/tsc-official/202612pickupxxx.webp',
-            themeColor: '#6f4975',
+            name: 'アク＠サイバー妖怪',
+            romanName: 'AKU@Saibāyōkai',
+            feature: '観るだけじゃ終わらない、みんなで体験を作るサイバー妖怪',
+            reason: 'サイバー世界に迷い込んだ妖怪、サイバー妖怪アクです👻2026年4月に活動を開始し、Twitchを中心に毎日配信中！なんと活動半年を前に1,000フォロワーを達成しました！マーケティング・プロモーションの実務経験を活かして、ゲーム実況から視聴者参加型企画、トークバラエティ、歌ってみたまでジャンルを問わずマルチに活動中！さらに、配信者さん向けのマーケティング発信や活動分析・相談企画なども行っています。大切にしているのは「視聴者さんを絶対に置いてけぼりにしないこと」！ただ観るだけでなく、その時間や体験を一緒に楽しめるコンテンツづくりを心掛けています。これからは配信の枠も飛び出して、いろんな世界や媒体で皆さんと出会えるよう活動の幅を広げていきます！初見さんも大歓迎なので、ぜひ僕と一緒にいろんな世界を楽しみましょう！',
+            image: '/tsc-official/202612pickupaku.webp',
+            themeColor: '#750851',
             // 🌟 ここを追加！キャラクター個別の微調整ダイヤル
-            adjustX: "20%",     // マイナスで左、プラスで右に移動（例: "-5%"）
+            adjustX: "10%",     // マイナスで左、プラスで右に移動（例: "-5%"）
             // 🌟 SNS・プラットフォームリンクを追加
             links: {
-                x: 'https://x.com/xxx',
-                twitch: 'https://www.twitch.tv/xxx',
-                youtube: 'https://www.youtube.com/xxx', // 無い場合は省略または null
+                x: 'https://x.com/akucyberghost',
+                twitch: 'https://www.twitch.tv/aku0cyberghost',
+                youtube: 'https://www.youtube.com/@aku0cyberghost', // 無い場合は省略または null
             },
         },
         {
             id: 'rec_nov_03',
-            name: 'name',
-            romanName: 'ROMANNAME',
-            feature: 'テスト',
-            reason: 'テスト2',
-            image: '/tsc-official/202612pickupxxx.webp',
-            themeColor: '#e2caff',
+            name: 'アラウラ・ヒマ',
+            romanName: 'Alaula・Hima',
+            feature: '見た目はふわふわ、中身は関西弁＆絶叫系天使',
+            reason: '人間界で修行中の天使、アラウラ・ヒマです！TwitchでApex Legendsを中心に毎日配信中。誰もが気軽にコメントできて笑顔になれる、温かいリスナーさんに恵まれたアットホームな空間が自慢です。ふわふわした見た目とは裏腹に、配信が始まると関西弁＆絶叫（鼓膜注意！）の元気いっぱいトークが炸裂するギャップも魅力。ソロランクで自己ベスト更新に奮闘する姿を、みんなに見守られながら楽しく配信しています。2026年5月30日のデビューから成長を重ね、9月19日には念願のLive2D新モデルをお披露目！さらに12月19日(土)には、姉妹Vのお姉ちゃんと初主催「ひめひまカスタム」を開催し、APEX愛あふれる配信者さんたちと最高の大会を作ります。活動半年のまだまだ新人ですが、「いつでも帰ってこられる温かい場所」を大切に、感謝を胸に目指すはTwitchパートナー！初見さんも常連さんも、ぜひ天使の修行を見に来てくださいね！',
+            image: '/tsc-official/202612pickuphima.webp',
+            themeColor: '#d3e7f5',
             // 🌟 ここを追加！キャラクター個別の微調整ダイヤル
-            adjustX: "10%",     // マイナスで左、プラスで右に移動（例: "-5%"）
-            adjustScale: 0.7,  // バストアップが大きい場合は小さく調整
-            adjustY: "-20%",    // 位置の微調整（マイナスで上、プラスで下に移動）
+            adjustX: "12%",     // マイナスで左、プラスで右に移動（例: "-5%"）
+            adjustY: "1%",    // 位置の微調整（マイナスで上、プラスで下に移動）
             // 🌟 SNS・プラットフォームリンクを追加
             links: {
-                x: 'https://x.com/xxx',
-                twitch: 'https://www.twitch.tv/xxx',
-                other: 'https://xxx/', // 無い場合は省略または null
+                x: 'https://x.com/alaula_hima',
+                twitch: 'https://www.twitch.tv/alaula_hima',
+                youtube: 'https://www.youtube.com/@alaula_hima', // 無い場合は省略または null
+            },
+        },
+        {
+            id: 'rec_nov_04',
+            name: 'Stage-F（森の賢人たち：虎のオー）',
+            romanName: 'Stage-F(Mori no Kenjintachi Tora no Ō)',
+            feature: 'レトロで温かみのあるドット絵の魔術師',
+            reason: '「森の賢人たち：虎のオー」の創作アカウント『Stage-F』です。TSCサーバー管理者（ヒロキング）主催の「Twitch7000人記念カスタムのカウントダウン前動画」や「TSCサーバー4000人記念カスタムのカウントダウン前動画」、さらにはTSCサーバーホームページの解説動画などを担当させていただきました。これまでに制作したドット絵はなんと1000件以上！フリーRPG制作ツール「WolfRPGEditor」規格をベースにしている為、細かな動きは難しいですが、可愛く歩くドット絵からスタンプ、マウスカーソルまで幅広く制作可能です！さらに「AviUtl2」を使った動画編集の指南も承っておりますので、お気軽にご用命ください！',
+            image: '/tsc-official/202612pickupStage-F.webp',
+            themeColor: '#ffec89',
+            // 🌟 ここを追加！キャラクター個別の微調整ダイヤル
+            adjustX: "5%",     // マイナスで左、プラスで右に移動（例: "-5%"）
+//            adjustScale: 0.7,  // バストアップが大きい場合は小さく調整
+            adjustY: "-15%",    // 位置の微調整（マイナスで上、プラスで下に移動）
+            // 🌟 SNS・プラットフォームリンクを追加
+            links: {
+                x: 'https://x.com/Sage_Fo',
             },
         },
     ]

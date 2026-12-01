@@ -1,12 +1,12 @@
 import { pickups202611 } from './creators/2026-11';
 // 新しい月が増えたらここに追加インポート
-// import { pickups202612 } from './creators/2026-12';
+ import { pickups202612 } from './creators/2026-12';
 // import { pickups202701 } from './creators/2027-01';
 
 // 🌟 最新月が配列の先頭（[0]）に来るように並べる
 const monthlyList = [
 //  pickups202701, // 1月を追加したらここを先頭にする
-//  pickups202612, // 12月を追加したらここを先頭にする
+  pickups202612, // 12月を追加したらここを先頭にする
   pickups202611,
 ];
 
